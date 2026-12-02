@@ -1,6 +1,6 @@
 # Corporate default model on real bankruptcies
 
-[![CI](https://github.com/narasimhamungi/CreditRiskLab/actions/workflows/tests.yml/badge.svg)](https://github.com/narasimhamungi/CreditRiskLab/actions/workflows/tests.yml)
+[![CI](https://github.com/narasimhamungi/corporate-default-model/actions/workflows/tests.yml/badge.svg)](https://github.com/narasimhamungi/corporate-default-model/actions/workflows/tests.yml)
 
 Probability of default, LGD, EAD, expected loss and Basel IRB capital, built on SEC filings from US companies that went bankrupt and validated against the distress models a credit analyst would reach for first.
 
